@@ -1,0 +1,7 @@
+{
+  "name": "El Padel - Premium Athletic Wear",
+  "description": "A luxury e-commerce experience for modern padel players, featuring high-performance apparel and Mediterranean-inspired design.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
